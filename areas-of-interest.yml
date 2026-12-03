@@ -18,15 +18,14 @@
     Yet, the governance structures of digital platforms remain private, with little to no accountability to the citizens and the public interest.
     
     Our work in this area looks at how institutions, economic organisations and technical systems influence and shape each other, particularly with a focus on authoritarianism and exclusionary politics. [_watch this space for upcoming work_]
-- title: "Interrogating the political economy of Big AI"
-  filter: "Interrogating the political economy of Big AI"
+- title: "Examining the political economy of Big AI"
+  filter: "Examining the political economy of Big AI"
   time: "2025 — 2026"
   description: |
-    For centuries, critical institutions and the world economy have been shaped by short-term speculation, based on cycles of promises by the most privileged followed by crises paid by the most marginalised.
-    
-    Today, newcomers join Big Tech companies in what we call Big AI, a project of vast, centralised infrastructures for massive datasets and compute power, taking over entire socio-economic sectors under pressure of often unclear incentives.
-    
-    We thus study the organisations, institutions, interests and relationships shaping technology policy, oversight and enforcement standards - as they are subject to this same pressure - compelled by the notion that sensible regulation can and must lead innovation so as to uphold scientific, cultural and democratic integrity across the board.
+    For over a decade, we have witnessed tech companies consolidate power, influence laws, rollback fundamental rights, and shape the very fabric of democratic societies. 
+    Today, established Big Tech companies and relatively newer industry actors are consolidating power on an unprecedented scale, giving rise to what we term 'Big AI'. 
+    These companies control vast, centralised infrastructures built on massive datasets and compute power. Their growing influence extends across entire socio-economic sectors and is often driven by speculative promises about AI’s potential. 
+    We study these systems and the organisations behind them, examining their interests, influence, power dynamics, and how these shape AI  policy, regulation, oversight, and enforcement.
 - title: "Advancing a science of evaluation"
   filter: "Advancing a science of evaluation"
   time: "2025 — 2026"
@@ -36,8 +35,8 @@
     Audits and evaluation serve as an important mechanism for producing systematic evidence of the behaviour of deployed systems, diagnosing emerging risks and harms, understanding their societal impact and supporting public accountability. 
     
     Our interest in this area spans from systematic understanding of contemporary evaluation practices, what methodological rigour entails, how methodological choices shape the claims we can make about AI systems, as well as the pathway from (and interdependence) between rigorous evaluation practices and public interest accountability. 
-- title: "AI and low-resource languages"
-  filter: "AI and low-resource languages"
+- title: "Developing equitable language technologies"
+  filter: "Developing equitable language technologies"
   time: "2025 — 2026"
   description: |
     Current major technological developments in AI tend to be built on the foundations of data theft, labour extraction, intrusive surveillance and a business model that maximises benefit to the company and its shareholders at any cost to the user. But this doesn’t have to be the way. 
@@ -49,6 +48,6 @@
   filter: "Mapping generative AI in public services"
   time: "2025 — 2026"
   description: |
-    Despite the growing push by government bodies to integrate generative AI into the public services, on the where, why, how, and when remains scarce. 
-    
-    We are interested in examining the incorporation, procurement, transparency, and governance practices of the use of generative AI in government functions and public service operations. Our work initially focuses in the context of Ireland. [watch this space for upcoming work **(work only starting now)**]
+    Despite the growing push by government bodies to integrate generative AI into the public services, information on the where, why, how, and when these systems are used remains scarce. We are interested in examining the incorporation, procurement, transparency, and governance practices of the use of generative AI in government functions and public service operations. 
+    Our work initially focuses in the context of Ireland. 
+    We aim to share a database of use cases hopefully useful for journalists, civil society organisations, and policymakers inside and outside Ireland. [watch this space for upcoming work **(work only starting now)**]
