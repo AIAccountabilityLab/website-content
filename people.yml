@@ -23,7 +23,7 @@
     - https://bsky.app/profile/mbrauh.bsky.social
     - https://www.linkedin.com/in/maribethrauh/
     - https://maribeth.info/
-  name: Harshvardhan Pandit
+- name: Harshvardhan Pandit
   image: /people/HJP.jpg
   pronouns: he/him
   role: Research Fellow
@@ -92,7 +92,7 @@
   role: Research Assistant
   long: |
     Shane Gilligan recently completed a Master’s degree in Trinity College Dublin at the School of Computer Science and Statistics, focusing on auditing of social media recommender systems using sock puppet methodologies. He is currently undertaking research at the AI Accountability Lab under the supervision of Dr. Abeba Birhane. His work focuses on platform accountability, particularly audits of large platform recommender systems. 
- links:
+  links:
     - gilligs4@tcd.ie
     - http://www.linkedin.com/in/shane-gilligan-1ab748286
 - name: Haïrat Assoumani
